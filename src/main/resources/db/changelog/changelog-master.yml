@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/scripts/v1_create_consumptionMark_table.sql
+  - include:
+      file: db/changelog/scripts/v1_create_productItem_table.sql
+  - include:
+      file: db/changelog/scripts/v1_create_receipts_table.sql
+  - include:
+      file: db/changelog/scripts/v1_create_users_table.sql
